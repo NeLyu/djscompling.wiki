@@ -14,4 +14,5 @@
 
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
+\* Дедлайн 25 января 12:00
 
