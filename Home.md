@@ -9,5 +9,9 @@
 6. Fact Extraction
 7. Сетевой анализ (визуализация в Gephi)
 
-### Домашнее задание 1
+### Презентации 
+Можно найти [тут](https://github.com/NeLyu/djscompling/tree/master/presentations)
+
+### Домашние задания
+[Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
 
