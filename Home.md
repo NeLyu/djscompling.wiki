@@ -13,7 +13,6 @@
 Можно найти [тут](https://github.com/NeLyu/djscompling/tree/master/presentations)
 
 ### К занятию 22.01 
-* [презентация](https://kapitul.ru/owncloud/index.php/s/0oXCOb3fCWwH9t0)
 * [Jupyter Notebook](https://kapitul.ru/owncloud/index.php/s/TTOta03ElhdalJg)
 * [Тьюториал по регулярным выражениям](https://habr.com/ru/post/349860/)
 
