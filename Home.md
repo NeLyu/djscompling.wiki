@@ -11,6 +11,7 @@
 
 ### Презентации 
 Можно найти [тут](https://github.com/NeLyu/djscompling/tree/master/presentations)
+К занятию 22.01 [тут](https://kapitul.ru/owncloud/index.php/s/0oXCOb3fCWwH9t0)
 
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
