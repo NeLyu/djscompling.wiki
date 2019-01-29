@@ -16,6 +16,8 @@
 * [Jupyter Notebook](https://kapitul.ru/owncloud/index.php/s/TTOta03ElhdalJg)
 * [Тьюториал по регулярным выражениям](https://habr.com/ru/post/349860/)
 
+### К занятию 29.01
+[TF*IDF](https://docs.google.com/spreadsheets/d/1r24LB3RFv_lThIIisI6gyLCrhwJZkWr0aMNTdTvxZ8M/edit?usp=sharing)
 
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
@@ -23,3 +25,4 @@
 
 [Домашнее задание 2](https://github.com/NeLyu/djscompling/tree/master/assignment2)
 \* Дедлайн 31 января 12:00 (полдень)
+
