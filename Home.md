@@ -19,10 +19,14 @@
 ### К занятию 29.01
 [TF*IDF](https://docs.google.com/spreadsheets/d/1r24LB3RFv_lThIIisI6gyLCrhwJZkWr0aMNTdTvxZ8M/edit?usp=sharing)
 
+### К занятию 21.02
+[Презентация](https://kapitul.ru/owncloud/index.php/s/Uchh8fbxhrhQtVT)
+
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
 \* Дедлайн 25 января 12:00 (полдень)
 
 [Домашнее задание 2](https://github.com/NeLyu/djscompling/tree/master/assignment2)
 \* Дедлайн 31 января 12:00 (полдень)
+
 
