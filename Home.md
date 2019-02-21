@@ -21,6 +21,7 @@
 
 ### К занятию 21.02
 [Презентация](https://kapitul.ru/owncloud/index.php/s/Uchh8fbxhrhQtVT)
+[notebook](https://colab.research.google.com/drive/1vKWpG4xlo_691URRDWCSfs9VmUSDzcJu)
 
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
