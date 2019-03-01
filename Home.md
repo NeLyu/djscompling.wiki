@@ -20,8 +20,11 @@
 [TF*IDF](https://docs.google.com/spreadsheets/d/1r24LB3RFv_lThIIisI6gyLCrhwJZkWr0aMNTdTvxZ8M/edit?usp=sharing)
 
 ### К занятию 21.02
-[Презентация](https://kapitul.ru/owncloud/index.php/s/Uchh8fbxhrhQtVT)
-[notebook](https://colab.research.google.com/drive/1vKWpG4xlo_691URRDWCSfs9VmUSDzcJu)
+* [Презентация](https://kapitul.ru/owncloud/index.php/s/Uchh8fbxhrhQtVT)
+* [notebook](https://colab.research.google.com/drive/1vKWpG4xlo_691URRDWCSfs9VmUSDzcJu)
+
+### К занятию 01.03
+[notebook](https://colab.research.google.com/drive/1TtD0AklZgB8vPeCTRwfhlTsYEBJhYUYX#scrollTo=9_esTtNnZ_wD)
 
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
