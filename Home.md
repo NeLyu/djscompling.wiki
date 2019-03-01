@@ -24,7 +24,7 @@
 * [notebook](https://colab.research.google.com/drive/1vKWpG4xlo_691URRDWCSfs9VmUSDzcJu)
 
 ### К занятию 01.03
-[notebook](https://colab.research.google.com/drive/1TtD0AklZgB8vPeCTRwfhlTsYEBJhYUYX#scrollTo=9_esTtNnZ_wD)
+[notebook](https://colab.research.google.com/drive/1TtD0AklZgB8vPeCTRwfhlTsYEBJhYUYX)
 
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
