@@ -26,11 +26,15 @@
 ### К занятию 01.03
 [notebook](https://colab.research.google.com/drive/1TtD0AklZgB8vPeCTRwfhlTsYEBJhYUYX)
 
+### К занятию 06.03
+[Презентация](https://docs.google.com/presentation/d/16wSx_4QmdEZfts5SSGuawNiQQxHKGKNLiDtB6Xv4qj8/edit?usp=sharing)
+
 ### Домашние задания
 [Домашнее задание 1](https://github.com/NeLyu/djscompling/tree/master/assignment1)
 \* Дедлайн 25 января 12:00 (полдень)
 
 [Домашнее задание 2](https://github.com/NeLyu/djscompling/tree/master/assignment2)
 \* Дедлайн 31 января 12:00 (полдень)
+
 
 
